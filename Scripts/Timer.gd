@@ -2,8 +2,8 @@ extends Node
 
 @onready var timer: Timer = $Timer
 
-func _ready() -> void:
+func _ready():
 	timer.start()
 	
 func _on_timer_timeout():
-	get_tree(.reload_current_scene())
+	get_tree().reload_current_scene()

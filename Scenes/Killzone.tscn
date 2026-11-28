@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://b7rf5flurcmm4"]
 
-[ext_resource type="Script" uid="uid://dhorcvcrbrsyw" path="res://killzone.gd" id="1_bw3er"]
+[ext_resource type="Script" uid="uid://dhorcvcrbrsyw" path="res://Scripts/killzone.gd" id="1_dviv5"]
 
 [node name="Area2D" type="Area2D" unique_id=1943879245]
-script = ExtResource("1_bw3er")
+script = ExtResource("1_dviv5")
 
 [node name="Timer" type="Timer" parent="." unique_id=145161486]
 

@@ -3,8 +3,9 @@
 [ext_resource type="Texture2D" uid="uid://b3ijikx745ke5" path="res://Textures/tileset (1).png" id="1_6phgx"]
 [ext_resource type="PackedScene" uid="uid://bj3pg5kxxa1qp" path="res://Scenes/flappy_bird.tscn" id="1_tumq0"]
 [ext_resource type="Texture2D" uid="uid://cldo6ur8td7k" path="res://Textures/four-seasons-tileset.png" id="2_81xng"]
-[ext_resource type="PackedScene" uid="uid://e2f6ilpph34b" path="res://Scenes/pipe.tscn" id="2_k5f4k"]
-[ext_resource type="Script" uid="uid://c4sxym607btdv" path="res://Scenes/pipe.gd" id="5_wqkje"]
+[ext_resource type="Texture2D" uid="uid://34fkqccph0ad" path="res://Textures/Sprite-0001-sheet.png" id="3_0f350"]
+[ext_resource type="PackedScene" uid="uid://cq00io33eakq0" path="res://Scenes/Top Pipe.tscn" id="4_81xng"]
+[ext_resource type="PackedScene" uid="uid://d11fdwh42lvog" path="res://Scenes/Bottom_Pipe.tscn" id="5_wqkje"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_81xng"]
 texture = ExtResource("1_6phgx")
@@ -311,12 +312,118 @@ texture = ExtResource("2_81xng")
 2:15/0 = 0
 3:15/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8c0lf"]
+texture = ExtResource("3_0f350")
+0:0/0 = 0
+1:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+12:7/0 = 0
+13:7/0 = 0
+14:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+
 [sub_resource type="TileSet" id="TileSet_3ygci"]
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_81xng")
 sources/1 = SubResource("TileSetAtlasSource_wqkje")
+sources/2 = SubResource("TileSetAtlasSource_8c0lf")
 
 [node name="Level" type="Node2D" unique_id=1913591105]
+
+[node name="Make Pipes" type="Node" parent="." unique_id=1193964761]
+
+[node name="Timer" type="Timer" parent="Make Pipes" unique_id=914537657]
+autostart = true
 
 [node name="Node" type="Node" parent="." unique_id=1809104126]
 
@@ -327,8 +434,8 @@ tile_set = SubResource("TileSet_3ygci")
 [node name="Background" type="TileMapLayer" parent="Node" unique_id=1615985982]
 
 [node name="CharacterBody2D" parent="." unique_id=1059114453 instance=ExtResource("1_tumq0")]
-position = Vector2(-657, -1)
+position = Vector2(-568, -28)
 
-[node name="Area2D" parent="." unique_id=1410859763 instance=ExtResource("2_k5f4k")]
-position = Vector2(834, 254)
-script = ExtResource("5_wqkje")
+[node name="Area2D" parent="." unique_id=1943879245 instance=ExtResource("4_81xng")]
+
+[node name="StaticBody2D" parent="." unique_id=551234021 instance=ExtResource("5_wqkje")]

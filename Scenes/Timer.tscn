@@ -6,4 +6,5 @@
 script = ExtResource("1_notwg")
 
 [node name="Timer" type="Timer" parent="." unique_id=40443522]
-wait_time = 70.0
+wait_time = 10.0
+autostart = true

@@ -1,23 +1,23 @@
 [gd_scene format=3 uid="uid://bj3pg5kxxa1qp"]
 
 [ext_resource type="Script" uid="uid://ubim5cdq6gtv" path="res://Scripts/flappy_bird.gd" id="1_l2cu4"]
+[ext_resource type="Texture2D" uid="uid://ch08kbcj7eopk" path="res://Textures/Still-export.png" id="2_06y7y"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_wcdim"]
 radius = 6.0827627
-
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_taht4"]
 
 [node name="Flappy Bird" type="CharacterBody2D" unique_id=1059114453]
 script = ExtResource("1_l2cu4")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1908092138]
-position = Vector2(152, 0)
+zoom = Vector2(4, 2)
 position_smoothing_enabled = true
 rotation_smoothing_enabled = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1853526606]
 shape = SubResource("CircleShape2D_wcdim")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1511446080]
-scale = Vector2(15, 15)
-texture = SubResource("PlaceholderTexture2D_taht4")
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2043102453]
+position = Vector2(-2.3841858e-07, -2.2737368e-13)
+scale = Vector2(0.28571427, 0.31578943)
+texture = ExtResource("2_06y7y")

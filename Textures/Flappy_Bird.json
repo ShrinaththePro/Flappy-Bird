@@ -1,0 +1,27 @@
+{ "frames": {
+   "Sprite-0001.": {
+	"frame": { "x": 0, "y": 0, "w": 256, "h": 256 },
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": { "x": 0, "y": 0, "w": 256, "h": 256 },
+	"sourceSize": { "w": 256, "h": 256 },
+	"duration": 100
+   }
+ },
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.14-beta1-x64",
+  "image": "Flappy_Bird.png.ase",
+  "format": "I8",
+  "size": { "w": 256, "h": 256 },
+  "scale": "1",
+  "frameTags": [
+  ],
+  "layers": [
+   { "name": "Layer 1", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 2", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+  ]
+ }
+}

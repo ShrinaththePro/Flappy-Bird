@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 
-const SPEED = 10.0
+const SPEED = 1.0
 const JUMP_VELOCITY = -200.0
 
 func _input(event: InputEvent) -> void:
