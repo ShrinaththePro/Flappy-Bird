@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bj3pg5kxxa1qp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wcdim"]
+radius = 6.0
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_taht4"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1059114453]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1908092138]
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1853526606]
+shape = SubResource("CircleShape2D_wcdim")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1511446080]
+position = Vector2(-4.7683716e-07, -4.7683716e-07)
+scale = Vector2(14.000001, 14.000001)
+texture = SubResource("PlaceholderTexture2D_taht4")

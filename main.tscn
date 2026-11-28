@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bja8r425fenms"]
+
+[ext_resource type="Script" uid="uid://cap6y66aumwdh" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Main" type="Node" unique_id=1012395362]
+script = ExtResource("1_ig7tw")
+
+[node name="Label" type="Label" parent="." unique_id=1880917617]
+offset_left = 546.0
+offset_top = 226.0
+offset_right = 799.0
+offset_bottom = 406.0
+theme_override_font_sizes/font_size = 50
