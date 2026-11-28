@@ -7,7 +7,7 @@ radius = 24.020824
 
 [sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_taht4"]
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1059114453]
+[node name="Flappy Bird" type="CharacterBody2D" unique_id=1059114453]
 script = ExtResource("1_l2cu4")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1908092138]

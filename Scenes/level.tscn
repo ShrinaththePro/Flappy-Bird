@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://bj3pg5kxxa1qp" path="res://Scenes/flappy_bird.tscn" id="1_tumq0"]
 [ext_resource type="Texture2D" uid="uid://cldo6ur8td7k" path="res://Textures/four-seasons-tileset.png" id="2_81xng"]
 [ext_resource type="PackedScene" uid="uid://e2f6ilpph34b" path="res://Scenes/pipe.tscn" id="2_k5f4k"]
+[ext_resource type="Script" uid="uid://c4sxym607btdv" path="res://Scenes/pipe.gd" id="5_wqkje"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_81xng"]
 texture = ExtResource("1_6phgx")
@@ -309,3 +310,4 @@ position = Vector2(-657, -1)
 
 [node name="Area2D" parent="." unique_id=1410859763 instance=ExtResource("2_k5f4k")]
 position = Vector2(834, 254)
+script = ExtResource("5_wqkje")
