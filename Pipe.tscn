@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cq00io33eakq0"]
+
+[ext_resource type="Script" uid="uid://dhorcvcrbrsyw" path="res://killzone.gd" id="1_1adrp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1adrp"]
+size = Vector2(201, 499)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xqn5b"]
+size = Vector2(199.5, 501)
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_i7ucc"]
+
+[node name="Area2D" type="Area2D" unique_id=1943879245]
+script = ExtResource("1_1adrp")
+
+[node name="Timer" type="Timer" parent="." unique_id=145161486]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=947991749]
+position = Vector2(-90.5, 15.5)
+shape = SubResource("RectangleShape2D_1adrp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1365032729]
+position = Vector2(-87.75, -961.5)
+shape = SubResource("RectangleShape2D_xqn5b")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1877716422]
+position = Vector2(-98, 13)
+scale = Vector2(0.4, 1)
+texture = SubResource("NoiseTexture2D_i7ucc")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=855592734]
+position = Vector2(-87, -966)
+scale = Vector2(0.4, 1)
+texture = SubResource("NoiseTexture2D_i7ucc")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
