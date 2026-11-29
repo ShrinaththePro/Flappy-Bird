@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://c3e163ojuq6b0"]
 
 [ext_resource type="PackedScene" uid="uid://blhde4qse1eo" path="res://Scenes/map.tscn" id="1_fuudy"]
+[ext_resource type="PackedScene" uid="uid://bd28o4421r1cw" path="res://Scenes/timer.tscn" id="3_8rbpu"]
 [ext_resource type="PackedScene" uid="uid://bj3pg5kxxa1qp" path="res://Scenes/flappy_bird.tscn" id="3_ienac"]
-[ext_resource type="Script" uid="uid://d33i34lxhfb44" path="res://Scripts/timer.gd" id="5_xylue"]
 
 [sub_resource type="GDScript" id="GDScript_xylue"]
 script/source = "extends Node2D
@@ -35,10 +35,6 @@ script = SubResource("GDScript_xylue")
 [node name="Map" parent="." unique_id=345590762 instance=ExtResource("1_fuudy")]
 
 [node name="Flappy Bird" parent="." unique_id=1059114453 instance=ExtResource("3_ienac")]
-position = Vector2(-1209, -189)
+position = Vector2(-1200, -102)
 
-[node name="Timer" type="Timer" parent="." unique_id=79459710]
-wait_time = 4096.0
-script = ExtResource("5_xylue")
-
-[connection signal="timeout" from="Timer" to="Timer" method="_on_timeout"]
+[node name="Timer" parent="." unique_id=1226244867 instance=ExtResource("3_8rbpu")]

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bd28o4421r1cw"]
+
+[ext_resource type="Script" uid="uid://d33i34lxhfb44" path="res://Scripts/timer.gd" id="1_pvhx5"]
+
+[node name="Timer" type="Timer" unique_id=1226244867]
+wait_time = 15.0
+script = ExtResource("1_pvhx5")
+
+[connection signal="timeout" from="." to="." method="_on_timeout"]
