@@ -1,5 +1,6 @@
 extends Node2D
 
+@onready var pipes: Node2D = $"."
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -8,4 +9,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+		var random_cooldown = randi_range(1,5)
+		var random_height = randf_range(375, -385)
+		var pipe_copy = pipes.duplicate()
+		pipes.position.y = random_height

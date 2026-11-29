@@ -10,6 +10,7 @@
 [node name="Map" parent="." unique_id=345590762 instance=ExtResource("1_fuudy")]
 
 [node name="Pipes" parent="." unique_id=828465061 instance=ExtResource("2_8rbpu")]
+position = Vector2(1, 0)
 script = ExtResource("3_fuudy")
 
 [node name="Flappy Bird" parent="." unique_id=1059114453 instance=ExtResource("3_ienac")]
