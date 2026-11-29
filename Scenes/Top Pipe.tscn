@@ -12,6 +12,7 @@ size = Vector2(86, 501)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1365032729]
 position = Vector2(-86, -961.5)
+rotation = -3.1415927
 shape = SubResource("RectangleShape2D_xqn5b")
 
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=855592734]
