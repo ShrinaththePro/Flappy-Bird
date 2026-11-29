@@ -1,6 +1,6 @@
 extends Node2D
 
-@onready var the_big_pipe: Node2D = $"The Big Pipe"
+const pipe_scene = preload("res://Scenes/Pipes.tscn")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -11,8 +11,9 @@ func spawn_pipe():
 	while true:
 		var random_cooldown = randf_range(1,5)
 		var random_height = randf_range(-385, 375)
-		var pipe_copy = the_big_pipe.duplicate()
+		
+		var pipe_copy = pipe_scene.instantiate()
 		add_child(pipe_copy)
-		pipe_copy.position.y = random_height
-		pipe_copy.position.x = 635
+		
+		pipe_copy.position = Vector2(635, random_height)
 		await get_tree().create_timer(random_cooldown).timeout
