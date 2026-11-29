@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://c3e163ojuq6b0"]
+
+[ext_resource type="PackedScene" uid="uid://blhde4qse1eo" path="res://Scenes/Map.tscn" id="1_xylue"]
+[ext_resource type="PackedScene" uid="uid://d11fdwh42lvog" path="res://Scenes/Bottom_Pipe.tscn" id="2_tj5wv"]
+[ext_resource type="PackedScene" uid="uid://bj3pg5kxxa1qp" path="res://Scenes/flappy_bird.tscn" id="3_ienac"]
+[ext_resource type="PackedScene" uid="uid://cq00io33eakq0" path="res://Scenes/Top Pipe.tscn" id="4_5rrr5"]
+[ext_resource type="PackedScene" uid="uid://c3t2usheqdjuy" path="res://Scenes/Timer.tscn" id="5_or7tv"]
+[ext_resource type="Script" uid="uid://bddrb2ovbq5w5" path="res://Scripts/World_Border.gd" id="5_tj5wv"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_esopp"]
+distance = -488.0
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_133si"]
+distance = 555.0
+
+[node name="Node2D" type="Node2D" unique_id=2094224079]
+
+[node name="Node" parent="." unique_id=2048833420 instance=ExtResource("1_xylue")]
+
+[node name="Bottom Pipe" parent="Node" unique_id=551234021 instance=ExtResource("2_tj5wv")]
+position = Vector2(134, 0)
+
+[node name="Top Pipe" parent="Node" unique_id=507767191 instance=ExtResource("4_5rrr5")]
+position = Vector2(71, 340)
+script = null
+
+[node name="Flappy Bird" parent="." unique_id=1059114453 instance=ExtResource("3_ienac")]
+position = Vector2(-905, -93)
+
+[node name="Make Pipes" type="Node" parent="." unique_id=1135938905]
+
+[node name="Timer" type="Timer" parent="Make Pipes" unique_id=405839819]
+autostart = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=530284633]
+script = ExtResource("5_tj5wv")
+
+[node name="Ground Hitbox" type="CollisionShape2D" parent="Area2D" unique_id=889700613]
+position = Vector2(0, 5)
+shape = SubResource("WorldBoundaryShape2D_esopp")
+
+[node name="Ceiling Hitbox" type="CollisionShape2D" parent="Area2D" unique_id=1916772901]
+position = Vector2(0, -215)
+shape = SubResource("WorldBoundaryShape2D_133si")
+
+[node name="Node2" parent="." unique_id=1828381867 instance=ExtResource("5_or7tv")]
+
+[connection signal="body_shape_entered" from="Area2D" to="Area2D" method="_on_body_shape_entered"]
