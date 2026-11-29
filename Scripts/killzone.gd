@@ -5,5 +5,5 @@ extends StaticBody2D
 
 
 
-	await get_tree().create_timer(2).timeout
-	get_tree().reload_current_scene()
+	#await get_tree().create_timer(2).timeout
+	#get_tree().reload_current_scene()
