@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://d3uac7wjorfa8"]
+
+[ext_resource type="PackedScene" uid="uid://d11fdwh42lvog" path="res://Scenes/Bottom_Pipe.tscn" id="1_iloy2"]
+[ext_resource type="PackedScene" uid="uid://cq00io33eakq0" path="res://Scenes/Top Pipe.tscn" id="2_y0sjt"]
+
+[node name="Pipes" type="Node2D" unique_id=1941990687]
+
+[node name="Bottom Pipe" parent="." unique_id=551234021 instance=ExtResource("1_iloy2")]
+position = Vector2(126, 0)
+
+[node name="Top Pipe" parent="." unique_id=507767191 instance=ExtResource("2_y0sjt")]
+position = Vector2(74, 459)

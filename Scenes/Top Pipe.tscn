@@ -4,24 +4,24 @@
 [ext_resource type="Texture2D" uid="uid://1p722mea43kd" path="res://Textures/Pipe-01-export.png" id="6_2au45"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xqn5b"]
-size = Vector2(86, 501)
+size = Vector2(86, 899)
 
 [node name="Top Pipe" type="StaticBody2D" unique_id=507767191]
 
 [node name="Timer" type="Timer" parent="." unique_id=145161486]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1365032729]
-position = Vector2(-86, -961.5)
-rotation = -3.1415927
+position = Vector2(-86.00002, -1109.5)
+rotation = 3.1415925
 shape = SubResource("RectangleShape2D_xqn5b")
 
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=855592734]
-position = Vector2(-84.99999, -835.0001)
-scale = Vector2(2.6860213, 7.6000414)
+position = Vector2(-84.99999, -791.6502)
+scale = Vector2(2.5, 8)
 texture = ExtResource("5_cr4c5")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=356345593]
-position = Vector2(-85, -1084)
+position = Vector2(-85, -1239.8164)
 rotation = 3.1415927
-scale = Vector2(2.6562498, 8.03125)
+scale = Vector2(2.5, 20)
 texture = ExtResource("6_2au45")
