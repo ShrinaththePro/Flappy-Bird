@@ -11,7 +11,7 @@ size = Vector2(86, 899)
 [node name="Timer" type="Timer" parent="." unique_id=145161486]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1365032729]
-position = Vector2(-86.00002, -1109.5)
+position = Vector2(-86.00002, -1111.5)
 rotation = 3.1415925
 shape = SubResource("RectangleShape2D_xqn5b")
 
