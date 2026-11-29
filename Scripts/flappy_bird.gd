@@ -16,4 +16,10 @@ func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 
+
+
 	move_and_slide()
+
+
+func _on_mouse_entered() -> void:
+	get_tree().reload_current_scene()
