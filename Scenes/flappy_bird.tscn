@@ -29,6 +29,8 @@ animations = [{
 script = ExtResource("1_l2cu4")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1908092138]
+limit_top = -93
+limit_bottom = -93
 position_smoothing_enabled = true
 rotation_smoothing_enabled = true
 

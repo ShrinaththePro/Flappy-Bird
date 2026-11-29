@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://cq00io33eakq0"]
 
-[ext_resource type="Script" uid="uid://dhorcvcrbrsyw" path="res://Scripts/killzone.gd" id="1_1adrp"]
 [ext_resource type="Texture2D" uid="uid://dsuin2cykg41j" path="res://Textures/Top Pipe-01-export.png" id="5_cr4c5"]
 [ext_resource type="Texture2D" uid="uid://1p722mea43kd" path="res://Textures/Pipe-01-export.png" id="6_2au45"]
 
@@ -8,7 +7,6 @@
 size = Vector2(86, 501)
 
 [node name="Top Pipe" type="StaticBody2D" unique_id=507767191]
-script = ExtResource("1_1adrp")
 
 [node name="Timer" type="Timer" parent="." unique_id=145161486]
 
