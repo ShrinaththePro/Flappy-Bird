@@ -2,8 +2,9 @@
 
 [ext_resource type="PackedScene" uid="uid://blhde4qse1eo" path="res://Scenes/map.tscn" id="1_fuudy"]
 [ext_resource type="PackedScene" uid="uid://d3uac7wjorfa8" path="res://Scenes/Pipes.tscn" id="2_8rbpu"]
-[ext_resource type="Script" uid="uid://dguwji1dgew6y" path="res://Scenes/PipeSpawner.gd" id="3_fuudy"]
+[ext_resource type="Script" uid="uid://dguwji1dgew6y" path="res://Scripts/PipeSpawner.gd" id="3_fuudy"]
 [ext_resource type="PackedScene" uid="uid://bj3pg5kxxa1qp" path="res://Scenes/flappy_bird.tscn" id="3_ienac"]
+[ext_resource type="Script" uid="uid://d33i34lxhfb44" path="res://Scripts/timer.gd" id="5_xylue"]
 
 [node name="Node2D" type="Node2D" unique_id=2094224079]
 
@@ -14,4 +15,10 @@ position = Vector2(1, 0)
 script = ExtResource("3_fuudy")
 
 [node name="Flappy Bird" parent="." unique_id=1059114453 instance=ExtResource("3_ienac")]
-position = Vector2(-913, -129)
+position = Vector2(-1209, -189)
+
+[node name="Timer" type="Timer" parent="." unique_id=79459710]
+wait_time = 4096.0
+script = ExtResource("5_xylue")
+
+[connection signal="timeout" from="Timer" to="Timer" method="_on_timeout"]

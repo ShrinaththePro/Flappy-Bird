@@ -6,7 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://vmc50c5ssw0p" path="res://Textures/Normal.png" id="4_w821v"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_wcdim"]
-radius = 6.0827627
+radius = 19.235384
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_7d3rj"]
 animations = [{
@@ -35,9 +35,12 @@ position_smoothing_enabled = true
 rotation_smoothing_enabled = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1853526606]
+position = Vector2(-87, 0)
 shape = SubResource("CircleShape2D_wcdim")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1963354643]
+z_index = 10
+position = Vector2(-84, 0)
 sprite_frames = SubResource("SpriteFrames_7d3rj")
 autoplay = "default"
 frame_progress = 0.42293403
