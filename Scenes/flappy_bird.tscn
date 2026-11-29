@@ -38,6 +38,6 @@ shape = SubResource("CircleShape2D_wcdim")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1963354643]
 sprite_frames = SubResource("SpriteFrames_7d3rj")
 autoplay = "default"
-frame_progress = 0.14947553
+frame_progress = 0.42293403
 
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]

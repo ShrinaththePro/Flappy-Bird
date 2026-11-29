@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://cq00io33eakq0"]
 
 [ext_resource type="Script" uid="uid://dhorcvcrbrsyw" path="res://Scripts/killzone.gd" id="1_1adrp"]
+[ext_resource type="Texture2D" uid="uid://dsuin2cykg41j" path="res://Textures/Top Pipe-01-export.png" id="5_cr4c5"]
+[ext_resource type="Texture2D" uid="uid://1p722mea43kd" path="res://Textures/Pipe-01-export.png" id="6_2au45"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xqn5b"]
 size = Vector2(86, 501)
-
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_i7ucc"]
 
 [node name="Top Pipe" type="StaticBody2D" unique_id=507767191]
 script = ExtResource("1_1adrp")
@@ -17,6 +17,12 @@ position = Vector2(-86, -961.5)
 shape = SubResource("RectangleShape2D_xqn5b")
 
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=855592734]
-position = Vector2(-87, -966)
-scale = Vector2(0.2, 1)
-texture = SubResource("NoiseTexture2D_i7ucc")
+position = Vector2(-84.99999, -835.0001)
+scale = Vector2(2.6860213, 7.6000414)
+texture = ExtResource("5_cr4c5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=356345593]
+position = Vector2(-85, -1084)
+rotation = 3.1415927
+scale = Vector2(2.6562498, 8.03125)
+texture = ExtResource("6_2au45")

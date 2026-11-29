@@ -1,17 +1,25 @@
 [gd_scene format=3 uid="uid://d11fdwh42lvog"]
 
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_6nbg0"]
+[ext_resource type="Texture2D" uid="uid://dsuin2cykg41j" path="res://Textures/Top Pipe-01-export.png" id="1_vg67q"]
+[ext_resource type="Texture2D" uid="uid://1p722mea43kd" path="res://Textures/Pipe-01-export.png" id="2_tf4wf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8c0lf"]
-size = Vector2(102, 507)
+size = Vector2(85, 507)
 
 [node name="StaticBody2D" type="StaticBody2D" unique_id=551234021]
 
-[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=760506283]
-position = Vector2(-138.7, 252)
-scale = Vector2(0.2, 1)
-texture = SubResource("NoiseTexture2D_6nbg0")
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=519974201]
+position = Vector2(-138, 123)
+rotation = -3.1415927
+scale = Vector2(2.6860213, 7.6000414)
+texture = ExtResource("1_vg67q")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1477238783]
+position = Vector2(-138, 376.15)
+rotation = -3.1415925
+scale = Vector2(2.6562498, 8.271875)
+texture = ExtResource("2_tf4wf")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1114726986]
-position = Vector2(-138, 252.5)
+position = Vector2(-137.5, 255)
 shape = SubResource("RectangleShape2D_8c0lf")
