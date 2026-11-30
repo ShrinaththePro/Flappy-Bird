@@ -38,3 +38,4 @@ script = SubResource("GDScript_xylue")
 position = Vector2(-1200, -102)
 
 [node name="Timer" parent="." unique_id=1226244867 instance=ExtResource("3_8rbpu")]
+position = Vector2(7743, -3977)

@@ -3,6 +3,10 @@
 [ext_resource type="PackedScene" uid="uid://d11fdwh42lvog" path="res://Scenes/Bottom_Pipe.tscn" id="1_iloy2"]
 [ext_resource type="Script" uid="uid://c8m4ipe5y3d8b" path="res://Scripts/pipes.gd" id="1_y0sjt"]
 [ext_resource type="PackedScene" uid="uid://cq00io33eakq0" path="res://Scenes/Top Pipe.tscn" id="2_y0sjt"]
+[ext_resource type="Script" uid="uid://cgj2xboa8i5ta" path="res://Scenes/Score.gd" id="4_8tuol"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8tuol"]
+size = Vector2(58, 423)
 
 [node name="Pipes" type="Node2D" unique_id=1941990687]
 script = ExtResource("1_y0sjt")
@@ -12,3 +16,13 @@ position = Vector2(126, 0)
 
 [node name="Top Pipe" parent="." unique_id=507767191 instance=ExtResource("2_y0sjt")]
 position = Vector2(74, 459)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2029110537]
+collision_mask = 2
+script = ExtResource("4_8tuol")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1371088919]
+position = Vector2(-14, -165.5)
+shape = SubResource("RectangleShape2D_8tuol")
+
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
