@@ -6,5 +6,5 @@ extends Node2D
 
 func _process(delta: float) -> void:
 	position.x -= speed * delta
-	if position.x <= bird.global_position.x - 100:
+	if position.x <= bird.global_position.x - 400:
 		queue_free()

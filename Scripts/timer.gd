@@ -1,12 +1,12 @@
 extends Node
 
+#const coin_scene = preload("res://Scenes/coin_maker.tscn")
+
 @onready var timer: Timer = $Timer
+const coin_scene = preload("res://Scenes/coin_maker.tscn")
 
-var coin_scene = "asdf"
-
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	$Timer.start()
+	timer.start()
 	spawn_coin()
 
 
@@ -29,5 +29,4 @@ func spawn_coin():
 
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
-	
 	queue_free()
