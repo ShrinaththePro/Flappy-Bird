@@ -2,10 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://b63utjigu0lwn" path="res://Scenes/coin_maker.tscn" id="2_4hjkw"]
 [ext_resource type="Script" uid="uid://x5gae4a2hdte" path="res://Scripts/timer.gd" id="2_ycw00"]
-[ext_resource type="Texture2D" uid="uid://bxrvaj4jtfodk" path="res://Textures/Clock_Coin.png" id="3_4hjkw"]
-
-[sub_resource type="CircleShape2D" id="CircleShape2D_4hjkw"]
-radius = 165.02727
+[ext_resource type="PackedScene" uid="uid://uxe2rfh5klx4" path="res://Scenes/THE COIN.tscn" id="3_4hjkw"]
 
 [node name="Node2D" type="Node2D" unique_id=1111821009]
 script = ExtResource("2_ycw00")
@@ -15,13 +12,6 @@ wait_time = 4096.0
 
 [node name="Node2D" parent="." unique_id=1424725601 instance=ExtResource("2_4hjkw")]
 
-[node name="Area2D2" type="Area2D" parent="Node2D" unique_id=106051606]
-
-[node name="Sprite2D2" type="Sprite2D" parent="Node2D/Area2D2" unique_id=2019460219]
-texture = ExtResource("3_4hjkw")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Area2D2" unique_id=459334475]
-position = Vector2(18, -6)
-shape = SubResource("CircleShape2D_4hjkw")
+[node name="Area2D2" parent="Node2D" unique_id=1880821873 instance=ExtResource("3_4hjkw")]
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
