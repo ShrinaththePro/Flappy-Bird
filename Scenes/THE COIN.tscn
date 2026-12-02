@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://uxe2rfh5klx4"]
 
-[ext_resource type="Script" uid="uid://b641j5r6oplbd" path="res://Scenes/Coins.gd" id="1_v8m85"]
+[ext_resource type="Script" uid="uid://b641j5r6oplbd" path="res://Scripts/Coins.gd" id="1_v8m85"]
 [ext_resource type="Texture2D" uid="uid://bxrvaj4jtfodk" path="res://Textures/Clock_Coin.png" id="2_u3ayb"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4hjkw"]
