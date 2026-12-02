@@ -2,7 +2,7 @@ extends CharacterBody2D
 
 
 const SPEED = 0
-const JUMP_VELOCITY = 500.0
+const JUMP_VELOCITY = 400.0
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("Jump"):

@@ -12,9 +12,6 @@ func _ready() -> void:
 		await get_tree().create_timer(2).timeout
 		spawn_coin()
 
-func _on_timer_timeout() -> void:
-	get_tree().reload_current_scene()
-
 func spawn_coin():
 	while true:
 		print("Spawning coins")
