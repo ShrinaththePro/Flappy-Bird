@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://bj3pg5kxxa1qp" path="res://Scenes/flappy_bird.tscn" id="3_ienac"]
 [ext_resource type="Script" uid="uid://c2sfjbqxwc5pg" path="res://Scenes/timer_2.gd" id="4_fuudy"]
 [ext_resource type="Script" uid="uid://l5dw2fabo4oc" path="res://Scenes/score.gd" id="5_xylue"]
+[ext_resource type="PackedScene" uid="uid://dfugno76k12sr" path="res://Scenes/Pause_Menu1.tscn" id="7_ienac"]
 
 [sub_resource type="GDScript" id="GDScript_xylue"]
 script/source = "extends Node2D
@@ -61,5 +62,7 @@ offset_top = -693.0
 offset_right = -491.0
 offset_bottom = -342.0
 script = ExtResource("5_xylue")
+
+[node name="CanvasLayer" parent="." unique_id=81179645 instance=ExtResource("7_ienac")]
 
 [connection signal="timeout" from="Timer2/Timer" to="Timer2" method="_on_timer_timeout"]
