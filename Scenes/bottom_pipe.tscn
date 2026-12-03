@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d11fdwh42lvog"]
 
-[ext_resource type="Texture2D" uid="uid://dsuin2cykg41j" path="res://Textures/Top Pipe-01-export.png" id="1_vg67q"]
-[ext_resource type="Texture2D" uid="uid://1p722mea43kd" path="res://Textures/Pipe-01-export.png" id="2_tf4wf"]
+[ext_resource type="Texture2D" uid="uid://dsuin2cykg41j" path="res://Textures/Top Pipe-01-export.png" id="1_w183e"]
+[ext_resource type="Texture2D" uid="uid://1p722mea43kd" path="res://Textures/Pipe-01-export.png" id="2_qecue"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8c0lf"]
 size = Vector2(85, 896)
@@ -12,13 +12,13 @@ size = Vector2(85, 896)
 position = Vector2(-138, 85.25641)
 rotation = -3.1415927
 scale = Vector2(2.5, 8)
-texture = ExtResource("1_vg67q")
+texture = ExtResource("1_w183e")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1477238783]
 position = Vector2(-138.00002, 533.1499)
 rotation = -3.1415925
 scale = Vector2(2.5, 20)
-texture = ExtResource("2_tf4wf")
+texture = ExtResource("2_qecue")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1114726986]
 position = Vector2(-137.5, 406)

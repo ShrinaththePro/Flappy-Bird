@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bd28o4421r1cw"]
 
-[ext_resource type="PackedScene" uid="uid://b63utjigu0lwn" path="res://Scenes/coin_maker.tscn" id="2_4hjkw"]
+[ext_resource type="PackedScene" uid="uid://b63utjigu0lwn" path="res://Scenes/coin.tscn" id="2_4hjkw"]
 [ext_resource type="Script" uid="uid://x5gae4a2hdte" path="res://Scripts/timer.gd" id="2_ycw00"]
-[ext_resource type="PackedScene" uid="uid://uxe2rfh5klx4" path="res://Scenes/THE COIN.tscn" id="3_4hjkw"]
+[ext_resource type="PackedScene" uid="uid://uxe2rfh5klx4" path="res://Scenes/coins.tscn" id="3_4hjkw"]
 
 [node name="Node2D" type="Node2D" unique_id=1111821009]
 script = ExtResource("2_ycw00")

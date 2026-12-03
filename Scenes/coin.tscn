@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b63utjigu0lwn"]
 
-[ext_resource type="Texture2D" uid="uid://bxrvaj4jtfodk" path="res://Textures/Clock_Coin.png" id="2_lihd2"]
+[ext_resource type="Texture2D" uid="uid://bxrvaj4jtfodk" path="res://Textures/Clock_Coin.png" id="1_2qo34"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_7d3rj"]
 radius = 165.02727
@@ -10,7 +10,7 @@ radius = 165.02727
 [node name="Area2D" type="Area2D" parent="." unique_id=508016283]
 
 [node name="Sprite2D2" type="Sprite2D" parent="Area2D" unique_id=1441319169]
-texture = ExtResource("2_lihd2")
+texture = ExtResource("1_2qo34")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1075753011]
 position = Vector2(18, -6)

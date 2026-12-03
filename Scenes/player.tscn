@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bj3pg5kxxa1qp"]
 
-[ext_resource type="Script" uid="uid://ubim5cdq6gtv" path="res://Scripts/flappy_bird.gd" id="1_l2cu4"]
+[ext_resource type="Script" uid="uid://ubim5cdq6gtv" path="res://Scripts/player.gd" id="1_l2cu4"]
 [ext_resource type="Texture2D" uid="uid://ch08kbcj7eopk" path="res://Textures/Still-export.png" id="2_06y7y"]
 [ext_resource type="Texture2D" uid="uid://dk82qs8423kti" path="res://Textures/Up.png" id="3_3yi32"]
 [ext_resource type="Texture2D" uid="uid://vmc50c5ssw0p" path="res://Textures/Normal.png" id="4_w821v"]

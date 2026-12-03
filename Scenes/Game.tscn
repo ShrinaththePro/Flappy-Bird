@@ -1,17 +1,16 @@
 [gd_scene format=3 uid="uid://c3e163ojuq6b0"]
 
 [ext_resource type="PackedScene" uid="uid://blhde4qse1eo" path="res://Scenes/map.tscn" id="1_fuudy"]
-[ext_resource type="Script" uid="uid://cvrgpxtjdmea4" path="res://Scenes/level.gd" id="1_tj5wv"]
+[ext_resource type="Script" uid="uid://cvrgpxtjdmea4" path="res://Scripts/score_tracking.gd" id="1_tj5wv"]
 [ext_resource type="PackedScene" uid="uid://bd28o4421r1cw" path="res://Scenes/timer.tscn" id="3_8rbpu"]
-[ext_resource type="PackedScene" uid="uid://bj3pg5kxxa1qp" path="res://Scenes/flappy_bird.tscn" id="3_ienac"]
-[ext_resource type="Script" uid="uid://c2sfjbqxwc5pg" path="res://Scenes/timer_2.gd" id="4_fuudy"]
-[ext_resource type="Script" uid="uid://l5dw2fabo4oc" path="res://Scenes/score.gd" id="5_xylue"]
-[ext_resource type="PackedScene" uid="uid://dfugno76k12sr" path="res://Scenes/Pause_Menu1.tscn" id="7_ienac"]
+[ext_resource type="PackedScene" uid="uid://bj3pg5kxxa1qp" path="res://Scenes/player.tscn" id="3_ienac"]
+[ext_resource type="Script" uid="uid://c2sfjbqxwc5pg" path="res://Scripts/timer_text.gd" id="4_fuudy"]
+[ext_resource type="PackedScene" uid="uid://dfugno76k12sr" path="res://Scenes/pause.tscn" id="7_ienac"]
 
 [sub_resource type="GDScript" id="GDScript_xylue"]
 script/source = "extends Node2D
 
-const pipe_scene = preload(\"res://Scenes/Pipes.tscn\")
+const pipe_scene = preload(\"res://Scenes/pipes.tscn\")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -29,6 +28,20 @@ func spawn_pipe():
 		
 		pipe_copy.position = Vector2(635, random_height)
 		await get_tree().create_timer(random_cooldown).timeout
+"
+
+[sub_resource type="GDScript" id="GDScript_tj5wv"]
+script/source = "extends Label
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
 "
 
 [node name="Node2D" type="Node2D" unique_id=2094224079]
@@ -61,7 +74,7 @@ offset_left = -990.0
 offset_top = -693.0
 offset_right = -491.0
 offset_bottom = -342.0
-script = ExtResource("5_xylue")
+script = SubResource("GDScript_tj5wv")
 
 [node name="CanvasLayer" parent="." unique_id=81179645 instance=ExtResource("7_ienac")]
 
