@@ -10,7 +10,7 @@ func spawn_coin():
 	while true:
 		# This is for debugging purposes
 		print("Spawning coins")
-		
+		print(position)
 		# This is controlling certain spawn factors
 		var random_cooldown = randf_range(1.5, 2.5)
 		var random_height = randf_range(-385, 375)
@@ -21,7 +21,7 @@ func spawn_coin():
 		add_child(coin_copy)
 		
 		# This sets the coin copy's position
-		coin_copy.position = Vector2(635, random_height)
+		coin_copy.position = Vector2(200, random_height)
 		await get_tree().create_timer(random_cooldown).timeout
 
 

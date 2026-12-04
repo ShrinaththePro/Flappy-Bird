@@ -57,6 +57,7 @@ position = Vector2(-1200, -102)
 
 [node name="Timer" parent="." unique_id=1226244867 instance=ExtResource("3_8rbpu")]
 position = Vector2(7743, -3977)
+speed = null
 
 [node name="Timer2" type="Label" parent="." unique_id=863585385]
 offset_left = -1512.0
@@ -66,7 +67,7 @@ offset_bottom = -622.0
 script = ExtResource("4_fuudy")
 
 [node name="Timer" type="Timer" parent="Timer2" unique_id=1752403489]
-wait_time = 15.0
+wait_time = 166.014
 autostart = true
 
 [node name="Score" type="Label" parent="." unique_id=646195991]
