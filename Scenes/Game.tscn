@@ -53,7 +53,7 @@ script = SubResource("GDScript_xylue")
 [node name="Map" parent="." unique_id=345590762 instance=ExtResource("1_fuudy")]
 
 [node name="Flappy Bird" parent="." unique_id=1059114453 instance=ExtResource("3_ienac")]
-position = Vector2(5325, 4)
+position = Vector2(4338, -3)
 
 [node name="Timer" parent="." unique_id=1226244867 instance=ExtResource("3_8rbpu")]
 position = Vector2(5853, -16)
@@ -66,7 +66,7 @@ offset_bottom = -622.0
 script = ExtResource("4_fuudy")
 
 [node name="Timer" type="Timer" parent="Timer2" unique_id=1752403489]
-wait_time = 166.014
+wait_time = 20.0
 autostart = true
 
 [node name="Score" type="Label" parent="." unique_id=646195991]

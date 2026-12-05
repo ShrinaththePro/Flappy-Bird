@@ -26,23 +26,23 @@ animations = [{
 }]
 
 [node name="Flappy Bird" type="CharacterBody2D" unique_id=1059114453]
+position = Vector2(-25, 13)
 collision_layer = 3
 script = ExtResource("1_l2cu4")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1853526606]
-position = Vector2(-87, 0)
+position = Vector2(1, 0)
 shape = SubResource("CircleShape2D_wcdim")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1963354643]
 z_index = 10
-position = Vector2(-84, 0)
+position = Vector2(4, 0)
 sprite_frames = SubResource("SpriteFrames_7d3rj")
 autoplay = "default"
 frame_progress = 0.42293403
 
 [node name="Camera2D2" type="Camera2D" parent="." unique_id=261312882]
-position = Vector2(-86, 0)
-offset = Vector2(500, 0)
+position = Vector2(2, 0)
 limit_top = -95
 limit_bottom = -93
 position_smoothing_enabled = true
