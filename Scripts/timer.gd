@@ -2,10 +2,9 @@
 extends Node
 
 # These are the variables
-@onready var timer: Timer = $Timer
+
 const coin_scene = preload("res://Scenes/coins.tscn")
 @export var speed: float = 200.0
-@export var speedy: float = 200
 @onready var timer_pos: Node2D = $"."
 var coin_copy = coin_scene.instantiate()
 
@@ -28,7 +27,6 @@ func spawn_coin():
 
 # This waits for a bit then spawns coins
 func _ready() -> void:
-	timer.start()
 	while true:
-		await get_tree().create_timer(5).timeout
+		await get_tree().create_timer(1).timeout
 		spawn_coin()

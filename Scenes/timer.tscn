@@ -8,5 +8,4 @@ script = ExtResource("2_ycw00")
 
 [node name="Area2D2" parent="." unique_id=1880821873 instance=ExtResource("3_4hjkw")]
 
-[node name="Timer" type="Timer" parent="." unique_id=347331135]
-wait_time = 40.0
+[node name="Timer" type="Timer" parent="." unique_id=1512012682]
