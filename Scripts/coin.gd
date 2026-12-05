@@ -2,7 +2,8 @@
 extends Area2D
 
 # This is to avoid hard coding
-@export var speed: float = -100.0
+# When this value is negative and position is negative, it doesnt move, but when positive, move wrong way.
+@export var speed: float = 100.0
 @onready var coin: Area2D = $"."
 
 # This makes the coins move

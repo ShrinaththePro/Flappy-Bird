@@ -6,6 +6,8 @@ extends Node
 const coin_scene = preload("res://Scenes/coins.tscn")
 @export var speed: float = 200.0
 @onready var timer_pos: Node2D = $"."
+var coin_copy = coin_scene.instantiate()
+
 
 func spawn_coin():
 	while true:
@@ -31,6 +33,10 @@ func _ready() -> void:
 	while true:
 		await get_tree().create_timer(2).timeout
 		spawn_coin()
+
+var x = func _process(delta: float) -> void:
+	coin_copy.position.x -= speed * delta
+
 	
-#func _process(delta: float) -> void:
-	#timer_pos.position.x -= speed * delta
+func _process(delta: float) -> void:
+	timer_pos.position.x -= speed * delta
