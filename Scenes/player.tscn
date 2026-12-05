@@ -29,12 +29,6 @@ animations = [{
 collision_layer = 3
 script = ExtResource("1_l2cu4")
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1908092138]
-limit_top = -93
-limit_bottom = -93
-position_smoothing_enabled = true
-rotation_smoothing_enabled = true
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1853526606]
 position = Vector2(-87, 0)
 shape = SubResource("CircleShape2D_wcdim")
@@ -45,5 +39,13 @@ position = Vector2(-84, 0)
 sprite_frames = SubResource("SpriteFrames_7d3rj")
 autoplay = "default"
 frame_progress = 0.42293403
+
+[node name="Camera2D2" type="Camera2D" parent="." unique_id=261312882]
+position = Vector2(-86, 0)
+offset = Vector2(500, 0)
+limit_top = -95
+limit_bottom = -93
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true
 
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]

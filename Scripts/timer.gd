@@ -5,12 +5,12 @@ extends Node
 @onready var timer: Timer = $Timer
 const coin_scene = preload("res://Scenes/coins.tscn")
 @export var speed: float = 200.0
+@onready var timer_pos: Node2D = $"."
 
 func spawn_coin():
 	while true:
 		# This is for debugging purposes
 		print("Spawning coins")
-		print(position)
 		# This is controlling certain spawn factors
 		var random_cooldown = randf_range(1.5, 2.5)
 		var random_height = randf_range(-385, 375)
@@ -31,3 +31,6 @@ func _ready() -> void:
 	while true:
 		await get_tree().create_timer(2).timeout
 		spawn_coin()
+	
+#func _process(delta: float) -> void:
+	#timer_pos.position.x -= speed * delta

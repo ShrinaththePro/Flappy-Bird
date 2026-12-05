@@ -53,11 +53,10 @@ script = SubResource("GDScript_xylue")
 [node name="Map" parent="." unique_id=345590762 instance=ExtResource("1_fuudy")]
 
 [node name="Flappy Bird" parent="." unique_id=1059114453 instance=ExtResource("3_ienac")]
-position = Vector2(-1200, -102)
+position = Vector2(5325, 4)
 
 [node name="Timer" parent="." unique_id=1226244867 instance=ExtResource("3_8rbpu")]
-position = Vector2(7743, -3977)
-speed = null
+position = Vector2(5853, -16)
 
 [node name="Timer2" type="Label" parent="." unique_id=863585385]
 offset_left = -1512.0
