@@ -6,13 +6,13 @@ extends Area2D
 @export var speed: float = 0.0
 @onready var coin: Area2D = $"."
 
-
 # This makes the coins move
 func _process(delta: float) -> void:
 	position.x -= 500 * delta
 	position.y -= 0 * delta
 # This makes them collectable
 func _on_body_entered(body: Node2D) -> void:
+	var timer = get_parent().get_node("Timer")
+	timer.start(timer.time_left + 5.0)
+
 	queue_free()
-	get_tree().current_scene.score += 1
-	get_tree().current_scene.get_node("Score").text = str(get_tree().current_scene.score)
