@@ -7,11 +7,11 @@
 [node name="Node2D" type="Node2D" unique_id=1111821009]
 script = ExtResource("2_ycw00")
 
-[node name="Timer" type="Timer" parent="." unique_id=1226244867]
-wait_time = 4096.0
+[node name="Timer" type="Timer" parent="." unique_id=347331135]
+wait_time = 40.0
 
 [node name="Node2D" parent="." unique_id=1424725601 instance=ExtResource("2_4hjkw")]
+scale = Vector2(0.5, 0.5)
 
 [node name="Area2D2" parent="Node2D" unique_id=1880821873 instance=ExtResource("3_4hjkw")]
-
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+scale = Vector2(0.5, 0.5)
