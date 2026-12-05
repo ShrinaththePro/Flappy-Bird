@@ -33,10 +33,3 @@ func _ready() -> void:
 	while true:
 		await get_tree().create_timer(2).timeout
 		spawn_coin()
-
-var x = func _process(delta: float) -> void:
-	coin_copy.position.x -= speed * delta
-
-	
-func _process(delta: float) -> void:
-	timer_pos.position.x -= speed * delta
