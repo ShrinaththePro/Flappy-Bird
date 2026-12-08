@@ -3,11 +3,16 @@
 [ext_resource type="Script" uid="uid://cewm5jwmxgbl8" path="res://Scripts/pause_menu_1.gd" id="1_fgbe1"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=81179645]
+process_mode = 3
 script = ExtResource("1_fgbe1")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=502474477]
-offset_right = 720.0
-offset_bottom = 1280.0
+offset_left = 3.0
+offset_top = -7.0
+offset_right = 723.0
+offset_bottom = 1273.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
 color = Color(0, 0, 0, 0.60784316)
 
 [node name="Button" type="Button" parent="ColorRect" unique_id=258389617]
