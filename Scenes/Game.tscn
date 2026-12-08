@@ -57,7 +57,6 @@ script = SubResource("GDScript_xylue")
 position = Vector2(-1218, -43)
 
 [node name="Timer" parent="." unique_id=1226244867 instance=ExtResource("3_8rbpu")]
-process_mode = 1
 position = Vector2(-621, -11)
 
 [node name="Timer2" type="Label" parent="." unique_id=863585385]
