@@ -4,11 +4,14 @@
 [ext_resource type="PackedScene" uid="uid://uxe2rfh5klx4" path="res://Scenes/coins.tscn" id="3_4hjkw"]
 
 [node name="Node2D" type="Node2D" unique_id=1111821009]
+process_mode = 1
 script = ExtResource("2_ycw00")
 
 [node name="Area2D2" parent="." unique_id=1880821873 instance=ExtResource("3_4hjkw")]
+process_mode = 1
 collision_layer = 4
 collision_mask = 4
 
 [node name="Timer" type="Timer" parent="." unique_id=347331135]
+process_mode = 1
 wait_time = 40.0

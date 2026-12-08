@@ -28,6 +28,7 @@ func spawn_coin():
 
 # This waits for a bit then spawns coins
 func _ready() -> void:
+	process_mode = Node.PROCESS_MODE_PAUSABLE
 	timer.start()
 	while true:
 		await get_tree().create_timer(5).timeout
