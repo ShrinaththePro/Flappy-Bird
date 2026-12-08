@@ -27,7 +27,8 @@ animations = [{
 
 [node name="Flappy Bird" type="CharacterBody2D" unique_id=1059114453]
 position = Vector2(-25, 13)
-collision_layer = 3
+collision_layer = 7
+collision_mask = 5
 script = ExtResource("1_l2cu4")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1853526606]

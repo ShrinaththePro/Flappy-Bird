@@ -12,7 +12,7 @@ func _process(delta: float) -> void:
 	position.x -= 500 * delta
 	position.y -= 0 * delta
 # This makes them collectable
-func _on_body_entered(body: Node2D) -> void:
-	timer.start(timer.time_left + 10.0)
+func _on_body_entered(body: CharacterBody2D) -> void:
+	timer.start(timer.time_left +  10.0)
 
 	queue_free()

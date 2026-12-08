@@ -13,12 +13,12 @@ func _input(event: InputEvent) -> void:
 # This kills when you touch something
 func _process(delta: float) -> void:
 	position.x += SPEED
-	#if is_on_wall():
-		#get_tree().reload_current_scene()
-	#if is_on_ceiling():
-		#get_tree().reload_current_scene()
-	#if is_on_floor():
-		#get_tree().reload_current_scene()
+	if is_on_wall():
+		get_tree().change_scene_to_file("res://Scenes/death_screen.tscn")
+	if is_on_ceiling():
+		get_tree().reload_current_scene()
+	if is_on_floor():
+		get_tree().reload_current_scene()
 
 # This creates gravity
 func _physics_process(delta: float) -> void:
