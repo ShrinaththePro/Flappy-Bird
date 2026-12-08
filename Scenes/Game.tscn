@@ -11,7 +11,7 @@
 script/source = "extends Node2D
 
 const pipe_scene = preload(\"res://Scenes/pipes.tscn\")
-
+@export var random_cooldown = randf_range(1.5, 5)
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	spawn_pipe()
@@ -20,7 +20,6 @@ func _ready() -> void:
 func spawn_pipe():
 	while true:
 		print(\"Spawning pipes\")
-		var random_cooldown = randf_range(1.5, 2.5)
 		var random_height = randf_range(-385, 375)
 		
 		var pipe_copy = pipe_scene.instantiate()
