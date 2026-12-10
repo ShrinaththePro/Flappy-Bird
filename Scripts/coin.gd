@@ -5,7 +5,7 @@ extends Area2D
 # When this value is negative and position is negative, it doesnt move, but when positive, move wrong way.
 @export var speed: float = 0.0
 @onready var coin: Area2D = $"."
-@onready var timer: Timer = $"../../Timer2/Timer"
+@onready var timer: Timer = $"../Timer"
 
 # This makes the coins move
 func _process(delta: float) -> void:

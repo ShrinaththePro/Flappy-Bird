@@ -4,9 +4,8 @@ extends Label
 # These are the variables
 #@onready var timer: Timer = $Timer
 #@onready var timer_2: Label = $"."
-@onready var timer: Timer = $Timer
 @onready var timer_2: Label = $"."
-
+@onready var timer: Timer = $"Game Timer"
 
 # This resets the game after time is up
 func _on_timer_timeout() -> void:

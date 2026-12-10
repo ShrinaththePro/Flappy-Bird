@@ -8,7 +8,7 @@ const coin_scene = preload("res://Scenes/coins.tscn")
 @export var speedy: float = 200
 @onready var timer_pos: Node2D = $"."
 var coin_copy = coin_scene.instantiate()
-
+@onready var game_timer_overlay: Label = $"../Game Timer Overlay"
 
 func spawn_coin():
 	print("Spawning coins")
