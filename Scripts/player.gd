@@ -4,6 +4,9 @@ extends CharacterBody2D
 # These are the jump and speed
 const SPEED = 0
 const JUMP_VELOCITY = 400.0
+var floating: bool = false
+var flying: bool = false
+
 
 # This makes you move after key pressed
 func _input(event: InputEvent) -> void:
@@ -24,6 +27,4 @@ func _process(delta: float) -> void:
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity -= get_gravity() * delta
-
-
 	move_and_slide()

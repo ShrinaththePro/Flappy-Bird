@@ -43,7 +43,7 @@ func _process(delta: float) -> void:
 	pass
 "
 
-[node name="Node2D" type="Node2D" unique_id=2094224079]
+[node name="Root" type="Node2D" unique_id=2094224079]
 script = ExtResource("1_tj5wv")
 
 [node name="Pipe Spawner" type="Node2D" parent="." unique_id=1844533218]
@@ -55,17 +55,17 @@ script = SubResource("GDScript_xylue")
 [node name="Flappy Bird" parent="." unique_id=1059114453 instance=ExtResource("3_ienac")]
 position = Vector2(-1218, -43)
 
-[node name="Timer" parent="." unique_id=1226244867 instance=ExtResource("3_8rbpu")]
+[node name="Coin Spawner" parent="." unique_id=1226244867 instance=ExtResource("3_8rbpu")]
 position = Vector2(-621, -11)
 
-[node name="Timer2" type="Label" parent="." unique_id=863585385]
+[node name="Game Timer Overlay" type="Label" parent="." unique_id=863585385]
 offset_left = -1512.0
 offset_top = -688.0
 offset_right = -1398.0
 offset_bottom = -622.0
 script = ExtResource("4_fuudy")
 
-[node name="Timer" type="Timer" parent="Timer2" unique_id=1752403489]
+[node name="Game Timer" type="Timer" parent="Game Timer Overlay" unique_id=1752403489]
 wait_time = 20.0
 autostart = true
 
@@ -76,6 +76,6 @@ offset_right = -491.0
 offset_bottom = -342.0
 script = SubResource("GDScript_tj5wv")
 
-[node name="CanvasLayer" parent="." unique_id=81179645 instance=ExtResource("7_ienac")]
+[node name="Pause Scene" parent="." unique_id=81179645 instance=ExtResource("7_ienac")]
 
-[connection signal="timeout" from="Timer2/Timer" to="Timer2" method="_on_timer_timeout"]
+[connection signal="timeout" from="Game Timer Overlay/Game Timer" to="Game Timer Overlay" method="_on_timer_timeout"]

@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://blhde4qse1eo"]
 
 [ext_resource type="Texture2D" uid="uid://b3ijikx745ke5" path="res://Textures/tileset (1).png" id="1_p3ir5"]
-[ext_resource type="Script" uid="uid://cbxdhr3lybila" path="res://Scenes/map.gd" id="1_q0mm3"]
+[ext_resource type="Script" uid="uid://cbxdhr3lybila" path="res://Scripts/map.gd" id="1_q0mm3"]
 [ext_resource type="Texture2D" uid="uid://cldo6ur8td7k" path="res://Textures/four-seasons-tileset.png" id="2_myvm1"]
 [ext_resource type="Texture2D" uid="uid://34fkqccph0ad" path="res://Textures/Sprite-0001-sheet.png" id="3_q0mm3"]
 

@@ -1,5 +1,7 @@
 extends Node
 
+# So I wanted to change the names of these to be more bett
+
 @export var scroll_speed: float = 150.0
 
 @onready var background: TileMapLayer = $Background
