@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bd28o4421r1cw" path="res://Scenes/timer.tscn" id="3_8rbpu"]
 [ext_resource type="PackedScene" uid="uid://bj3pg5kxxa1qp" path="res://Scenes/player.tscn" id="3_ienac"]
 [ext_resource type="Script" uid="uid://c2sfjbqxwc5pg" path="res://Scripts/timer_text.gd" id="4_fuudy"]
+[ext_resource type="FontFile" uid="uid://cholyh60amvc4" path="res://Fonts/Fredoka-VariableFont_wdth,wght.ttf" id="6_fgofq"]
 [ext_resource type="PackedScene" uid="uid://dfugno76k12sr" path="res://Scenes/pause.tscn" id="7_ienac"]
 
 [sub_resource type="GDScript" id="GDScript_xylue"]
@@ -56,24 +57,32 @@ script = SubResource("GDScript_xylue")
 position = Vector2(-1218, -43)
 
 [node name="Coin Spawner" parent="." unique_id=1226244867 instance=ExtResource("3_8rbpu")]
+visible = false
 position = Vector2(-621, -11)
 
 [node name="Game Timer Overlay" type="Label" parent="." unique_id=863585385]
+visible = false
 offset_left = -1512.0
 offset_top = -688.0
 offset_right = -1398.0
 offset_bottom = -622.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 64
 script = ExtResource("4_fuudy")
 
 [node name="Game Timer" type="Timer" parent="Game Timer Overlay" unique_id=1752403489]
-wait_time = 20.0
+wait_time = 4096.0
 autostart = true
 
 [node name="Score" type="Label" parent="." unique_id=646195991]
+visible = false
 offset_left = -990.0
 offset_top = -693.0
 offset_right = -491.0
 offset_bottom = -342.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_fgofq")
+theme_override_font_sizes/font_size = 64
 script = SubResource("GDScript_tj5wv")
 
 [node name="Pause Scene" parent="." unique_id=81179645 instance=ExtResource("7_ienac")]
