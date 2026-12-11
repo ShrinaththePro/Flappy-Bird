@@ -6,6 +6,9 @@
 [ext_resource type="Script" uid="uid://decmyj5nywk48" path="res://Themes/play.gd" id="3_6vd4x"]
 [ext_resource type="Script" uid="uid://41b0x7an7m2n" path="res://Themes/Options.gd" id="4_n82rj"]
 [ext_resource type="Script" uid="uid://c5iooj3on4iss" path="res://Themes/quit.gd" id="5_0061g"]
+[ext_resource type="VideoStream" uid="uid://cutmxr5ejfk4y" path="res://Themes/Godot gameplay.ogv" id="7_6vd4x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6vd4x"]
 
 [node name="TitleScreen" type="Control" unique_id=1416590943]
 layout_mode = 3
@@ -15,6 +18,17 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1764936986]
+z_index = -1000
+custom_minimum_size = Vector2(1, 1)
+layout_mode = 1
+offset_right = 720.0
+offset_bottom = 1280.0
+stream = ExtResource("7_6vd4x")
+autoplay = true
+expand = true
+loop = true
+
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1746748144]
 layout_mode = 1
 anchors_preset = 15
@@ -23,6 +37,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_55kwv")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_6vd4x")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=687403804]
 layout_mode = 2
