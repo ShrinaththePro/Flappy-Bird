@@ -1,17 +1,14 @@
-# This is the code for the Timer Overlay
 extends Label
 
-# These are the variables
-#@onready var timer: Timer = $Timer
-#@onready var timer_2: Label = $"."
-@onready var timer_2: Label = $"."
+const BOTSMATIC_FONT = preload("res://Fonts/BotsmaticDemo-MXOr.ttf")
+
 @onready var timer: Timer = $"Game Timer"
 
-# This resets the game after time is up
+func _ready() -> void:
+	add_theme_font_override("font", BOTSMATIC_FONT)
+
 func _on_timer_timeout() -> void:
 	get_tree().reload_current_scene()
 
-# This changes the text overlay's text
-func _process(delta: float) -> void:
-	text = str(ceil(timer.time_left))
-	timer_2.text = text
+func _process(_delta: float) -> void:
+	text = str(int(ceil(timer.time_left)))

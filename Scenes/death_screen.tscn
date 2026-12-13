@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://l8j7dgtj4tq0"]
 
 [ext_resource type="Script" uid="uid://cia2ixamhfun0" path="res://Scripts/Death_Button.gd" id="1_8hps1"]
+[ext_resource type="AudioStream" uid="uid://ck33l4keeabls" path="res://Themes/alexzavesa-dramatic-ambient-507411.mp3" id="2_rwas2"]
 
 [node name="Death Screen" type="CanvasLayer" unique_id=2027378407]
 
@@ -28,5 +29,9 @@ grow_horizontal = 2
 grow_vertical = 2
 text = "Try again?"
 script = ExtResource("1_8hps1")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1895195076]
+stream = ExtResource("2_rwas2")
+autoplay = true
 
 [connection signal="pressed" from="Background/Restart Button" to="Background/Restart Button" method="_on_pressed"]
