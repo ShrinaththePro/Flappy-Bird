@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://d11fdwh42lvog"]
+
+[ext_resource type="Texture2D" uid="uid://dsuin2cykg41j" path="res://Textures/Top Pipe-01-export.png" id="1_w183e"]
+[ext_resource type="Texture2D" uid="uid://1p722mea43kd" path="res://Textures/Pipe-01-export.png" id="2_qecue"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8c0lf"]
+size = Vector2(85, 896)
+
+[node name="Static Body" type="StaticBody2D" unique_id=551234021]
+
+[node name="Top Sprite" type="Sprite2D" parent="." unique_id=519974201]
+position = Vector2(-138, 85.25641)
+rotation = -3.1415927
+scale = Vector2(2.5, 8)
+texture = ExtResource("1_w183e")
+
+[node name="Bottom Sprite" type="Sprite2D" parent="." unique_id=1477238783]
+position = Vector2(-138.00002, 533.1499)
+rotation = -3.1415925
+scale = Vector2(2.5, 20)
+texture = ExtResource("2_qecue")
+
+[node name="Hitbox" type="CollisionShape2D" parent="." unique_id=1114726986]
+position = Vector2(-137.5, 406)
+shape = SubResource("RectangleShape2D_8c0lf")

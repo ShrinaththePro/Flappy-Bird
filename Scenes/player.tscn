@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://bj3pg5kxxa1qp"]
+
+[ext_resource type="Script" uid="uid://ubim5cdq6gtv" path="res://Scripts/player.gd" id="1_l2cu4"]
+[ext_resource type="Texture2D" uid="uid://ch08kbcj7eopk" path="res://Textures/Still-export.png" id="2_06y7y"]
+[ext_resource type="Texture2D" uid="uid://dk82qs8423kti" path="res://Textures/Up.png" id="3_3yi32"]
+[ext_resource type="Texture2D" uid="uid://vmc50c5ssw0p" path="res://Textures/Normal.png" id="4_w821v"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wcdim"]
+radius = 19.235384
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7d3rj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_3yi32")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_w821v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_06y7y")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="Flappy Bird" type="CharacterBody2D" unique_id=1059114453]
+position = Vector2(-25, 13)
+collision_layer = 7
+collision_mask = 5
+script = ExtResource("1_l2cu4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1853526606]
+position = Vector2(1, 0)
+shape = SubResource("CircleShape2D_wcdim")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1963354643]
+z_index = 10
+position = Vector2(4, 0)
+sprite_frames = SubResource("SpriteFrames_7d3rj")
+autoplay = "default"
+frame_progress = 0.42293403
+
+[node name="Camera2D2" type="Camera2D" parent="." unique_id=261312882]
+position = Vector2(2, 0)
+limit_top = -95
+limit_bottom = -93
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
